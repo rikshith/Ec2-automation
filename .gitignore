@@ -1,0 +1,8 @@
+.ssh/
+.git/
+
+#terraform state files
+
+.terraform
+.terraform.lock.hcl/
+terraform.tfstate
