@@ -4,7 +4,7 @@ provider "aws" {
 
 resource "aws_key_pair" "generated" {
   key_name   = var.key_name
-  public_key = file("/home/ubuntu/Ec2-automation/ssh/id_rsa.pub")
+  public_key = file("${path.module}/ssh/id_rsa.pub")
 }
 
 resource "aws_instance" "web" {
